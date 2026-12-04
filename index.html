@@ -54,6 +54,13 @@ h2 + .pub { border-top: 0; padding-top: 4px; }
 .pub .tags a:hover { background: var(--accent); color: var(--ink); text-decoration: none; }
 
 .me { font-weight: 700; }
+.plist { list-style: none; margin: 0; padding: 0; }
+.plist li { padding: 7px 0; border-top: 1px solid var(--line); }
+.plist li:first-child { border-top: 0; }
+.plist .t { font-weight: 600; }
+.plist .meta { color: var(--muted); font-size: 15px; }
+.plist .tags a { font-size: 13px; background: var(--tag); color: var(--accent); border-radius: 4px; padding: 1px 7px; font-weight: 600; margin-left: 4px; }
+.plist .tags a:hover { background: var(--accent); color: var(--ink); text-decoration: none; }
 .row { display: flex; justify-content: space-between; gap: 16px; margin: 0 0 8px; }
 .row .when { color: var(--muted); white-space: nowrap; font-size: 16px; }
 .row .sub { color: var(--muted); font-size: 16px; }
@@ -106,47 +113,25 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
 <p>한국의 공공 기록(기업 공시, 버전별 법령, 고문헌)으로 데이터셋을 직접 구축하고, 가능한 경우 분석을 사전 등록하며, 코드와 데이터를 공개합니다.</p>
 </div>
 
-<h2><span lang="en">Papers</span><span lang="ko">논문</span></h2>
+<h2><span lang="en">Selected papers</span><span lang="ko">주요 논문</span></h2>
 
 <div class="pub">
-<svg class="thumb" viewBox="0 0 220 150" role="img" aria-label="Error of bound, blend and runs as the bound gets looser" font-family="Times New Roman, Times, Noto Serif KR, serif">
-<rect x="24" y="14" width="44" height="110" fill="#2f6fd6" opacity=".08"/><rect x="68" y="14" width="80" height="110" fill="#2e9d6a" opacity=".08"/><rect x="148" y="14" width="62" height="110" fill="#e8862a" opacity=".08"/>
-<line x1="24" y1="124" x2="210" y2="124" stroke="#8a93a6" stroke-width="1.2"/><line x1="24" y1="14" x2="24" y2="124" stroke="#8a93a6" stroke-width="1.2"/>
-<path d="M24 122 L210 22" stroke="#2f6fd6" stroke-width="2.6" fill="none"/>
-<path d="M24 80 L210 80" stroke="#e8862a" stroke-width="2.6" fill="none"/>
-<path d="M24 121 C70 110 120 96 150 88 C175 83 195 81 210 80.5" stroke="#2e9d6a" stroke-width="2.6" fill="none"/>
-<text x="46" y="30" font-size="11" fill="#2f6fd6" text-anchor="middle">bound</text><text x="108" y="30" font-size="11" fill="#2e9d6a" text-anchor="middle">blend</text><text x="179" y="30" font-size="11" fill="#e8862a" text-anchor="middle">runs</text>
-<text x="117" y="143" font-size="11" fill="#8a93a6" text-anchor="middle">bound distance to optimum &#8594;</text>
+<svg class="thumb" viewBox="0 0 220 150" role="img" aria-label="Leakage moves the weak vendor's scores toward the strong vendor's" font-family="Times New Roman, Times, Noto Serif KR, serif">
+<defs><marker id="m5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8862a"/></marker></defs>
+<line x1="10" y1="112" x2="212" y2="112" stroke="#8a93a6" stroke-width="1.2"/>
+<path d="M10 111 C34 111 42 40 60 40 C78 40 86 111 110 111" stroke="#e8862a" stroke-width="2" stroke-dasharray="5 3" fill="none"/>
+<path d="M58 111 C82 111 90 40 108 40 C126 40 134 111 158 111" stroke="#e8862a" stroke-width="2.6" fill="none"/>
+<path d="M100 111 C124 111 132 40 150 40 C168 40 176 111 200 111" stroke="#2f6fd6" stroke-width="2.6" fill="none"/>
+<line x1="62" y1="30" x2="102" y2="30" stroke="#e8862a" stroke-width="1.6" marker-end="url(#m5)"/>
+<text x="60" y="24" font-size="11" fill="#e8862a" text-anchor="middle">honest</text><text x="108" y="24" font-size="11" fill="#e8862a" text-anchor="middle">leaked</text><text x="158" y="24" font-size="11" fill="#2f6fd6" text-anchor="middle">strong</text>
+<text x="110" y="131" font-size="11" fill="#8a93a6" text-anchor="middle">backtest score &#8594;</text>
+<text x="110" y="146" font-size="11" fill="#d64545" text-anchor="middle">a narrower gap fools the buyer</text>
 </svg>
 <div>
-  <div class="title">When Does the Bound Win? Mapping Optimality-Gap Estimation from a Few Heuristic Runs</div>
-  <div class="meta"><span class="me">Jinhyung Bae</span> · 2026 · <span lang="en">Submitted</span><span lang="ko">투고</span></div>
-  <div class="note" lang="en">After a few heuristic runs, should the optimality gap be read from a solver's bound, from the runs, or from a blend? An exact quantile rule says when the bound wins, one ratio sets the blend weight, and a map over seven test beds, MIPLIB and facility location shows where a weight learned on solved instances carries over and where only the certified gap should be reported.</div>
-  <div class="note" lang="ko">휴리스틱을 몇 번 돌린 뒤 최적성 갭을 솔버의 하한, 실행값, 둘의 혼합 중 무엇으로 읽어야 할까? 하한이 이기는 조건을 정확한 분위수 규칙으로, 혼합 가중치를 하나의 비율로 설명하고, 7개 시험대와 MIPLIB·시설 입지 문제에서 풀린 인스턴스로 학습한 가중치가 언제 옮겨 가고 언제 인증된 갭만 보고해야 하는지 지도로 보임.</div>
-  <div class="tags"><a href="https://github.com/nepersoned/when-does-the-bound-win">Code &amp; results</a></div>
-</div>
-</div>
-
-<div class="pub">
-<svg class="thumb" viewBox="0 0 220 150" role="img" aria-label="Moving samples from an easy instance to a hard one" font-family="Times New Roman, Times, Noto Serif KR, serif">
-<defs><marker id="m3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f6fd6"/></marker><marker id="m4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8862a"/></marker></defs>
-<line x1="24" y1="124" x2="210" y2="124" stroke="#8a93a6" stroke-width="1.2"/><line x1="24" y1="14" x2="24" y2="124" stroke="#8a93a6" stroke-width="1.2"/>
-<path d="M28 20 C48 70 80 96 120 106 C150 112 180 115 208 116" stroke="#e8862a" stroke-width="2.6" fill="none"/>
-<path d="M28 84 C46 104 70 110 110 112 C150 114 180 115 208 115.5" stroke="#2f6fd6" stroke-width="2.6" fill="none"/>
-<circle cx="110" cy="104" r="4" fill="#e8862a"/><circle cx="110" cy="112" r="4" fill="#2f6fd6"/>
-<circle cx="170" cy="113" r="4" fill="none" stroke="#e8862a" stroke-width="1.8"/><circle cx="60" cy="106" r="4" fill="none" stroke="#2f6fd6" stroke-width="1.8"/>
-<path d="M103 117 C90 121 74 120 64 112" stroke="#2f6fd6" stroke-width="1.6" fill="none" stroke-dasharray="3 2" marker-end="url(#m3)"/>
-<path d="M116 98 C132 84 156 90 166 105" stroke="#e8862a" stroke-width="1.6" fill="none" stroke-dasharray="3 2" marker-end="url(#m4)"/>
-<text x="62" y="30" font-size="11" fill="#e8862a">hard</text><text x="34" y="78" font-size="11" fill="#2f6fd6">easy</text>
-<text x="117" y="143" font-size="11" fill="#8a93a6" text-anchor="middle">samples per instance &#8594;</text>
-</svg>
-<div>
-  <div class="title">When Does Reallocating a Sampling Budget Pay? Instance-wise Allocation for Neural Routing Solvers</div>
-  <div class="meta"><span class="me">Jinhyung Bae</span> · 2026 · <span lang="en">Submitted</span><span lang="ko">투고</span></div>
-  <div class="note" lang="en">How much is a non-uniform split of a sampling budget worth for neural TSP solvers? Measured with exact best-of-k curves: little on the training distribution, 12&#8211;13% of the optimality gap on mixed workloads, and predicted by the spread of instance difficulty, not its average. A 2-opt local search removes most of the gap.</div>
-  <div class="note" lang="ko">신경망 TSP 솔버에서 샘플링 예산을 인스턴스별로 다르게 나누면 얼마나 이득일까? 정확한 best-of-k 곡선으로 측정하면 학습 분포에서는 작고, 혼합 작업에서는 최적성 갭의 12&#8211;13%이며, 난이도의 평균이 아니라 편차가 이득을 예측함. 2-opt 지역 탐색이 갭 대부분을 없앤다는 점도 보고.</div>
-  <div class="tags"><a href="https://arxiv.org/abs/2609.27917">arXiv:2609.27917</a><a href="https://github.com/nepersoned/best-of-k-allocation">Code &amp; data</a></div>
-  <div class="note" style="color:var(--muted)"><i lang="en">Merges and corrects two earlier preprints; supersedes</i><i lang="ko">앞선 프리프린트 2편을 합치고 정정한 논문으로, 다음을 대체:</i> <a href="https://arxiv.org/abs/2608.13087">arXiv:2608.13087</a></div>
+  <div class="title">Hindsight for Sale: Look-Ahead Leakage and Acceptance Testing of Forecasting Vendors</div>
+  <div class="meta"><span class="me">Jinhyung Bae</span> &#183; 2026 &#183; <span lang="en">Working paper</span><span lang="ko">원고</span></div>
+  <div class="note" lang="en">When a vendor&#8217;s backtest can see the future, leakage hurts the buyer exactly when it narrows the gap between good and bad vendors; a bound that holds in every equilibrium values point-in-time audits against live trials and deferred payment.</div>
+  <div class="note" lang="ko">벤더의 백테스트가 미래를 볼 수 있을 때, 누수는 좋은 벤더와 나쁜 벤더의 격차를 좁힐 때에만 구매자에게 해가 됨을 보임. 모든 균형에서 성립하는 상한으로 시점 재현 감사의 가치를 매기고 라이브 트라이얼·지급 유예와 비교.</div>
 </div>
 </div>
 
@@ -165,6 +150,25 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
   <div class="note" lang="en">Aligning financial statements by fiscal-year end instead of actual filing date inflates PR-AUC by about 50% in KOSDAQ distress prediction, and later-amended database values add more; a model using only information public at prediction time is the honest benchmark.</div>
   <div class="note" lang="ko">코스닥 부실 예측에서 재무제표를 실제 공시일이 아닌 결산일 기준으로 붙이면 PR-AUC가 약 50% 부풀려지고, 나중에 정정된 DB 값을 쓰면 더 부풀려짐을 보임. 예측 시점에 공개된 정보만 쓴 모형이 공정한 비교 기준임.</div>
   <div class="tags"><a href="https://ssrn.com/abstract=7709638">SSRN:7709638</a><a href="https://github.com/nepersoned/lookahead-leakage-distress">Code &amp; results</a></div>
+</div>
+</div>
+
+<div class="pub">
+<svg class="thumb" viewBox="0 0 220 150" role="img" aria-label="Inverted-U optimal allocation" font-family="Times New Roman, Times, Noto Serif KR, serif">
+<line x1="24" y1="124" x2="210" y2="124" stroke="#8a93a6" stroke-width="1.2"/><line x1="24" y1="14" x2="24" y2="124" stroke="#8a93a6" stroke-width="1.2"/>
+<path d="M24 26 L210 94" stroke="#8a93a6" stroke-width="1.6" stroke-dasharray="5 4" fill="none"/>
+<path d="M24 123 L32 123 C35 30 40 22 52 30 C90 62 150 92 210 104" stroke="#2f6fd6" stroke-width="2.6" fill="none"/>
+<path d="M24 123 L66 123 C74 30 90 20 108 22 C145 30 180 52 210 66" stroke="#e8862a" stroke-width="2.6" fill="none"/>
+<path d="M24 123 L122 123 C134 42 158 22 184 22 C196 22 206 25 210 28" stroke="#2e9d6a" stroke-width="2.6" fill="none"/>
+<text x="117" y="143" font-size="11" fill="#8a93a6" text-anchor="middle">harder &#8592; pass rate &#8594; easier</text>
+</svg>
+<div>
+  <div class="title">Give Up to Get More: Priors, Not Policies, Govern Test-Time Compute Allocation</div>
+  <div class="meta"><span class="me">Jinhyung Bae</span> · 2026 · <span lang="en">Under review</span><span lang="ko">심사 중</span></div>
+  <div class="note" lang="en">The optimal allocation of repeated LLM attempts is inverted-U in difficulty, and the gain over round-robin comes from prior information, not from the policy; includes an audit of 221 allocation papers.</div>
+  <div class="note" lang="ko">LLM 반복 시도의 최적 배분은 난이도에 대해 역U자형이며, 균등 배분 대비 이득은 배분 정책이 아니라 사전 정보에서 나옴을 보임. 배분 논문 221편 검토 포함.</div>
+  <div class="tags"><a href="https://arxiv.org/abs/2611.06372">arXiv:2611.06372</a><a href="https://github.com/nepersoned/priors-not-policies">Code</a></div>
+  <div class="note" style="color:var(--muted)"><i lang="en">Grew out of earlier work on neural routing solvers, now the separate manuscript listed below.</i><i lang="ko">신경망 라우팅 솔버에 관한 앞선 연구에서 출발했으며, 그 연구는 아래의 별도 논문으로 정리됨.</i></div>
 </div>
 </div>
 
@@ -189,45 +193,13 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
 </div>
 </div>
 
-<div class="pub">
-<svg class="thumb" viewBox="0 0 220 150" role="img" aria-label="Inverted-U optimal allocation" font-family="Times New Roman, Times, Noto Serif KR, serif">
-<line x1="24" y1="124" x2="210" y2="124" stroke="#8a93a6" stroke-width="1.2"/><line x1="24" y1="14" x2="24" y2="124" stroke="#8a93a6" stroke-width="1.2"/>
-<path d="M24 26 L210 94" stroke="#8a93a6" stroke-width="1.6" stroke-dasharray="5 4" fill="none"/>
-<path d="M24 123 L32 123 C35 30 40 22 52 30 C90 62 150 92 210 104" stroke="#2f6fd6" stroke-width="2.6" fill="none"/>
-<path d="M24 123 L66 123 C74 30 90 20 108 22 C145 30 180 52 210 66" stroke="#e8862a" stroke-width="2.6" fill="none"/>
-<path d="M24 123 L122 123 C134 42 158 22 184 22 C196 22 206 25 210 28" stroke="#2e9d6a" stroke-width="2.6" fill="none"/>
-<text x="117" y="143" font-size="11" fill="#8a93a6" text-anchor="middle">harder &#8592; pass rate &#8594; easier</text>
-</svg>
-<div>
-  <div class="title">Give Up to Get More: Priors, Not Policies, Govern Test-Time Compute Allocation</div>
-  <div class="meta"><span class="me">Jinhyung Bae</span> · 2026 · <span lang="en">Under review</span><span lang="ko">심사 중</span></div>
-  <div class="note" lang="en">The optimal allocation of repeated LLM attempts is inverted-U in difficulty, and the gain over round-robin comes from prior information, not from the policy; includes an audit of 221 allocation papers.</div>
-  <div class="note" lang="ko">LLM 반복 시도의 최적 배분은 난이도에 대해 역U자형이며, 균등 배분 대비 이득은 배분 정책이 아니라 사전 정보에서 나옴을 보임. 배분 논문 221편 검토 포함.</div>
-  <div class="tags"><a href="https://arxiv.org/abs/2611.06372">arXiv:2611.06372</a><a href="https://github.com/nepersoned/priors-not-policies">Code</a></div>
-  <div class="note" style="color:var(--muted)"><i lang="en">Grew out of earlier work on neural routing solvers, now the separate manuscript above.</i><i lang="ko">신경망 라우팅 솔버에 관한 앞선 연구에서 출발했으며, 그 연구는 위의 별도 논문으로 정리됨.</i></div>
-</div>
-</div>
-
-<div class="pub">
-<svg class="thumb" viewBox="0 0 220 150" role="img" aria-label="Circular evaluation loop" font-family="Times New Roman, Times, Noto Serif KR, serif">
-<defs><marker id="m1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8e44ad"/></marker>
-<marker id="m2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f6fd6"/></marker></defs>
-<rect x="2" y="18" width="70" height="30" rx="15" fill="#2f6fd6"/><text x="37" y="38" font-size="12" text-anchor="middle" fill="#fff">&#23609;&#29203; &#8594; &#50980;&#50684;</text>
-<rect x="84" y="18" width="52" height="30" rx="15" fill="none" stroke="#2f6fd6" stroke-width="1.5"/><text x="110" y="38" font-size="11" text-anchor="middle" fill="#2f6fd6">prompt</text>
-<rect x="148" y="18" width="70" height="30" rx="15" fill="none" stroke="#8e44ad" stroke-width="1.5"/><text x="183" y="38" font-size="11" text-anchor="middle" fill="#8e44ad">answer key</text>
-<line x1="72" y1="33" x2="82" y2="33" stroke="#2f6fd6" stroke-width="1.6" marker-end="url(#m2)"/><line x1="136" y1="33" x2="146" y2="33" stroke="#8e44ad" stroke-width="1.6" marker-end="url(#m1)"/>
-<path d="M183 48 C183 88 37 88 37 50" stroke="#8e44ad" stroke-width="1.8" fill="none" marker-end="url(#m1)"/>
-<text x="110" y="104" font-size="12" text-anchor="middle" fill="#8e44ad" font-weight="bold">scored correct (circular)</text>
-<text x="110" y="134" font-size="12" text-anchor="middle" fill="#2e9d6a">published translation: &#50980;&#49452; &#8800; &#50980;&#50684;</text>
-</svg>
-<div>
-  <div class="title">Assessing Evaluation Circularity in Machine Translation of Korean Historical Records</div>
-  <div class="meta"><span class="me">Jinhyung Bae</span>, Dain Kil, Seongmin Oh, Seungmin Lee, Seongmin Park · 2026 · <span lang="en">Under review</span><span lang="ko">심사 중</span></div>
-  <div class="note" lang="en">When the answer key is built from the same name lexicon given to the model, names outside the lexicon go unevaluated; we measure this and propose a reporting protocol.</div>
-  <div class="note" lang="ko">모델에 준 인명 사전으로 정답지를 만들면 사전에 없는 인명은 평가되지 않는 순환 구조를 측정하고, 보고 지침을 제안.</div>
-  <div class="tags"><a href="https://github.com/nepersoned/malmoi-sjw-eval">Replication material</a></div>
-</div>
-</div>
+<h2><span lang="en">Other papers</span><span lang="ko">기타 논문</span></h2>
+<ul class="plist">
+<li><span class="t">Ask the Bot or Ask the Community? Vendor AI Assistants and Software Support Forums</span> <span class="meta">2026 &#183; <span lang="en">Submitted</span><span lang="ko">투고</span></span></li>
+<li><span class="t">When Does the Bound Win? Mapping Optimality-Gap Estimation from a Few Heuristic Runs</span> <span class="meta">2026 &#183; <span lang="en">Submitted</span><span lang="ko">투고</span></span> <span class="tags"><a href="https://github.com/nepersoned/when-does-the-bound-win">Code</a></span></li>
+<li><span class="t">When Does Reallocating a Sampling Budget Pay? Instance-wise Allocation for Neural Routing Solvers</span> <span class="meta">2026 &#183; <span lang="en">Submitted</span><span lang="ko">투고</span></span> <span class="tags"><a href="https://arxiv.org/abs/2609.27917">arXiv:2609.27917</a><a href="https://github.com/nepersoned/best-of-k-allocation">Code</a></span></li>
+<li><span class="t">Assessing Evaluation Circularity in Machine Translation of Korean Historical Records</span> <span class="meta">with Dain Kil, Seongmin Oh, Seungmin Lee, Seongmin Park &#183; 2026 &#183; <span lang="en">Under review</span><span lang="ko">심사 중</span></span> <span class="tags"><a href="https://github.com/nepersoned/malmoi-sjw-eval">Replication</a></span></li>
+</ul>
 
 <h2><span lang="en">Experience</span><span lang="ko">경력</span></h2>
 <div class="row"><div><span lang="en">Laboratory Teaching Assistant, HUFS</span><span lang="ko">실습 조교, 한국외국어대학교</span><div class="sub"><span lang="en">Big Data Mining; Advanced Deep Learning</span><span lang="ko">빅데이터 마이닝, 고급 딥러닝</span></div></div><div class="when"><span lang="en">Mar – Jun 2026</span><span lang="ko">2026.03 – 2026.06</span></div></div>
