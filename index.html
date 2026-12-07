@@ -135,11 +135,11 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
 <h2><span lang="en">About</span><span lang="ko">소개</span></h2>
 <div lang="en">
 <p>I work on operations research and operations management, with stochastic models and game theory as my main tools. One line of my work asks how to spend a limited budget of attempts, such as restarts of a heuristic or samples from an AI model, across many problems, and what it is worth to know the best achievable result in advance. The other asks what happens when the evidence used to judge a model or a vendor can be gamed: how look-ahead leakage and other evaluation flaws make results look better than they are, and how buyers should test, audit and contract when they might.</p>
-<p>I also build datasets from Korean public records (corporate disclosures, versioned statutes, historical texts), pre-register empirical analyses where I can, and release code and data.</p>
+<p>I also build datasets from Korean public records (corporate disclosures, <a href="https://github.com/nepersoned/lextemporis">versioned statutes</a>, <a href="https://github.com/nepersoned/malmoi-sjw-eval">historical texts</a>), pre-register empirical analyses where I can, and release code and data.</p>
 </div>
 <div lang="ko">
 <p>확률 모형과 게임이론을 주된 도구로 경영과학(OR)과 운영관리(OM)를 연구합니다. 한 갈래는 휴리스틱의 재시작이나 AI 모델의 반복 샘플처럼 한정된 시도 예산을 여러 문제에 어떻게 나눠야 하는지, 그리고 도달 가능한 최선의 결과를 미리 아는 것이 얼마의 가치가 있는지를 다룹니다. 다른 한 갈래는 모델이나 벤더를 평가하는 근거가 조작될 수 있을 때를 다룹니다. 미래정보 누수 같은 평가 결함이 결과를 실제보다 좋아 보이게 만드는 방식과, 그럴 수 있을 때 구매자가 어떻게 검증·감사·계약해야 하는지를 연구합니다.</p>
-<p>한국의 공공 기록(기업 공시, 버전별 법령, 고문헌)으로 데이터셋도 직접 구축하고, 가능한 경우 실증 분석을 사전 등록하며, 코드와 데이터를 공개합니다.</p>
+<p>한국의 공공 기록(기업 공시, <a href="https://github.com/nepersoned/lextemporis">버전별 법령</a>, <a href="https://github.com/nepersoned/malmoi-sjw-eval">고문헌</a>)으로 데이터셋도 직접 구축하고, 가능한 경우 실증 분석을 사전 등록하며, 코드와 데이터를 공개합니다.</p>
 </div>
 
 <h2><span lang="en">Research map</span><span lang="ko">연구 지도</span></h2>
@@ -149,12 +149,8 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
   <div class="q"><span lang="en">How should a limited budget of attempts be spread across many problems?</span><span lang="ko">한정된 시도 예산을 여러 문제에 어떻게 나눌까?</span></div>
   <a class="node lead" href="#p-restarts"><span class="role"><span lang="en">theory</span><span lang="ko">이론</span></span><b>Allocating Restarts</b><span class="d"><span lang="en">What knowing the optimum is worth: a ceiling for adaptive restart allocation</span><span lang="ko">최적값을 아는 것의 가치: 적응형 재시작 배분의 상한</span></span></a>
   <div class="link" aria-hidden="true"></div>
-  <div class="sup">
+  <div class="sup one">
   <a class="node " href="#p-giveup"><span class="role"><span lang="en">evidence</span><span lang="ko">실증</span></span><b>Give Up to Get More</b><span class="d"><span lang="en">Language-model sampling: priors, not policies, set the gain</span><span lang="ko">언어 모델 샘플링: 이득을 정하는 건 정책이 아닌 사전 정보</span></span></a>
-  <a class="node " href="#p-realloc"><span class="role"><span lang="en">evidence</span><span lang="ko">실증</span></span><b>Reallocating a Sampling Budget</b><span class="d"><span lang="en">Neural routing solvers: when reallocation pays</span><span lang="ko">신경망 경로 솔버: 재배분이 이득일 때</span></span></a>
-  </div>
-  <div class="rel"><div class="lab"><span lang="en">related</span><span lang="ko">관련</span></div>
-  <a class="node minor" href="#p-bound"><b>When Does the Bound Win?</b><span class="d"><span lang="en">Estimating the optimum from a few heuristic runs</span><span lang="ko">몇 번의 휴리스틱 실행으로 최적값 추정</span></span></a>
   </div>
 </div>
 <div class="axis">
@@ -166,10 +162,7 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
   <a class="node " href="#p-distress"><span class="role"><span lang="en">evidence</span><span lang="ko">실증</span></span><b>Forecasting Distress</b><span class="d"><span lang="en">The calibration data: leakage in Korean early-warning models</span><span lang="ko">보정 자료: 한국 기업 부실 예측 모형의 누수</span></span></a>
   </div>
   <div class="rel"><div class="lab"><span lang="en">related</span><span lang="ko">관련</span></div>
-  <div class="sup">
-  <a class="node minor" href="#p-lex"><b>Grading Legal Rules</b><span class="d"><span lang="en">Checking executable statutes against independent records</span><span lang="ko">실행 가능한 법 규칙을 독립 기록으로 채점</span></span></a>
-  <a class="node minor" href="#p-tallip"><b>Evaluation Circularity</b><span class="d"><span lang="en">Circular evaluation in translating historical records</span><span lang="ko">고문헌 번역 평가의 순환성</span></span></a>
-  </div>
+  <a class="node minor" href="#p-rbm"><b>Depth Before Escalation</b><span class="d"><span lang="en">Clinical-trial monitoring: when self-reported indicators invite concealment</span><span lang="ko">임상시험 모니터링: 자가보고 지표가 은폐를 부를 때</span></span></a>
   </div>
 </div>
 </div>
@@ -217,14 +210,9 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
 
 <h2><span lang="en">Other papers</span><span lang="ko">기타 논문</span></h2>
 <ul class="plist">
+<li id="p-rbm"><span class="t">Depth Before Escalation: Self-Reported Risk Indicators, Concealment, and the Design of Risk-Based Monitoring</span> <span class="meta">2026 &#183; <span lang="en">Working paper</span><span lang="ko">작업 논문</span></span></li>
 <li id="p-distress"><span class="t">Forecasting Distress with Statements That Did Not Yet Exist: Look-Ahead Leakage and Data Vintages in Early-Warning Models</span> <span class="meta">2026 &#183; <span lang="en">Submitted</span><span lang="ko">투고</span></span> <span class="tags"><a href="https://ssrn.com/abstract=7709638">SSRN:7709638</a><a href="https://github.com/nepersoned/lookahead-leakage-distress">Code &amp; results</a></span></li>
 <li id="p-giveup"><span class="t">Give Up to Get More: Priors, Not Policies, Govern Test-Time Compute Allocation</span> <span class="meta">2026 &#183; <span lang="en">Under review</span><span lang="ko">심사 중</span></span> <span class="tags"><a href="https://arxiv.org/abs/2611.06372">arXiv:2611.06372</a><a href="https://github.com/nepersoned/priors-not-policies">Code</a></span></li>
-<li id="p-lex"><span class="t">Grading Executable Legal Rules Against Independent Records: Transitional Provisions and Korean SME Status</span> <span class="meta">2026 &#183; <span lang="en">Submitted</span><span lang="ko">투고</span></span> <span class="tags"><a href="https://arxiv.org/abs/2611.24055">arXiv:2611.24055</a><a href="https://github.com/nepersoned/lextemporis">Code &amp; data</a></span></li>
-<li><span class="t">Ask the Bot or Ask the Community? Vendor AI Assistants and Software Support Forums</span> <span class="meta">2026 &#183; <span lang="en">Submitted</span><span lang="ko">투고</span></span></li>
-<li id="p-bound"><span class="t">When Does the Bound Win? Mapping Optimality-Gap Estimation from a Few Heuristic Runs</span> <span class="meta">2026 &#183; <span lang="en">Submitted</span><span lang="ko">투고</span></span> <span class="tags"><a href="https://github.com/nepersoned/when-does-the-bound-win">Code</a></span></li>
-<li id="p-realloc"><span class="t">When Does Reallocating a Sampling Budget Pay? Instance-wise Allocation for Neural Routing Solvers</span> <span class="meta">2026 &#183; <span lang="en">Submitted</span><span lang="ko">투고</span></span> <span class="tags"><a href="https://arxiv.org/abs/2609.27917">arXiv:2609.27917</a><a href="https://github.com/nepersoned/best-of-k-allocation">Code</a></span></li>
-<li id="p-tallip"><span class="t">Assessing Evaluation Circularity in Machine Translation of Korean Historical Records</span> <span class="meta">with Dain Kil, Seongmin Oh, Seungmin Lee, Seongmin Park &#183; 2026 &#183; <span lang="en">Under review</span><span lang="ko">심사 중</span></span> <span class="tags"><a href="https://github.com/nepersoned/malmoi-sjw-eval">Replication</a></span></li>
-<li id="p-rbm"><span class="t">Depth Before Escalation: Self-Reported Risk Indicators, Concealment, and the Design of Risk-Based Monitoring</span> <span class="meta">2026 &#183; <span lang="en">Working paper</span><span lang="ko">작업 논문</span></span></li>
 </ul>
 
 <h2><span lang="en">Experience</span><span lang="ko">경력</span></h2>
