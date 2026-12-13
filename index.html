@@ -177,10 +177,10 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
 <text x="117" y="143" font-size="11" fill="#8a93a6" text-anchor="middle">restarts &#8594;</text>
 </svg>
 <div>
-  <div class="title">Allocating Restarts Across Instances: Tail Shape and the Value of Knowing the Optimum</div>
-  <div class="meta"><span class="me">Jinhyung Bae</span> &#183; 2026 &#183; <span lang="en">Submitted as two papers</span><span lang="ko">두 편으로 나눠 투고</span></div>
-  <div class="note" lang="en">Without knowing each instance&#8217;s optimum, sharing a restart budget adaptively gains at most an exact ceiling over a static split; learning the optimum makes up for not knowing it only when the tail exponent is at least two. On 36 datasets of stored restarts, floor information is what moves the optimality gap.</div>
-  <div class="note" lang="ko">여러 인스턴스에 재시작 예산을 나눌 때, 각 인스턴스의 최적값(바닥)을 모르면 적응형 배분의 이득은 정적 배분 대비 정확한 상한을 넘지 못함을 보임. 바닥을 데이터로 배우면 꼬리 지수가 2 이상일 때만 모르는 손해를 메움. 저장된 재시작 36개 데이터셋에서 최적성 격차를 움직이는 것은 바닥 정보임.</div>
+  <div class="title">Allocating Restarts Across Instances: The No-Information Ceiling and the Value of Knowing the Optimum</div>
+  <div class="meta"><span class="me">Jinhyung Bae</span> &#183; 2026 &#183; <span lang="en">Submitted</span><span lang="ko">투고</span></div>
+  <div class="note" lang="en">Without knowing each instance&#8217;s optimum, no restart policy, however adaptive, beats a static budget split with per-instance stopping by more than an exact ceiling; knowing the optimum is what moves past it. A guarded rule is never worse than equal allocation of half the budget, whatever the estimate, and replays of stored runs place most adaptive gains where the theory predicts.</div>
+  <div class="note" lang="ko">여러 인스턴스에 재시작 예산을 나눌 때, 각 인스턴스의 최적값(바닥)을 모르면 어떤 적응형 정책도 인스턴스별 정지를 쓰는 정적 배분을 정확한 상한 이상으로 이기지 못함을 보임. 이 상한을 넘게 하는 것은 바닥 정보임. 가드 규칙은 추정이 어떻든 예산 절반의 균등 배분보다 나쁘지 않고, 저장된 실행 재현에서 적응형 이득은 대부분 이론이 예측한 곳에 나타남.</div>
   <div class="tags"><a href="https://arxiv.org/abs/2612.07517">arXiv:2612.07517</a></div>
 </div>
 </div>
@@ -228,6 +228,7 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
 
 <h2><span lang="en">Other papers</span><span lang="ko">기타 논문</span></h2>
 <ul class="plist">
+<li id="p-learning"><span class="t">Learning the Optimum from Restarts: The Hellinger Index and the Exponent-Two Threshold</span> <span class="meta">2026 &#183; <span lang="en">Submitted</span><span lang="ko">투고</span></span> <span class="tags"><a href="https://arxiv.org/abs/2612.07517v1">arXiv:2612.07517v1</a></span></li>
 <li id="p-distress"><span class="t">Forecasting Distress with Statements That Did Not Yet Exist: Look-Ahead Leakage and Data Vintages in Early-Warning Models</span> <span class="meta">2026 &#183; <span lang="en">Submitted</span><span lang="ko">투고</span></span> <span class="tags"><a href="https://ssrn.com/abstract=7709638">SSRN:7709638</a><a href="https://github.com/nepersoned/lookahead-leakage-distress">Code &amp; results</a></span></li>
 <li id="p-giveup"><span class="t">Give Up to Get More: Priors, Not Policies, Govern Test-Time Compute Allocation</span> <span class="meta">2026 &#183; <span lang="en">Under review</span><span lang="ko">심사 중</span></span> <span class="tags"><a href="https://arxiv.org/abs/2611.06372">arXiv:2611.06372</a><a href="https://github.com/nepersoned/priors-not-policies">Code</a></span></li>
 </ul>
