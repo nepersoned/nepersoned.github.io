@@ -157,7 +157,7 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
 <div class="axis">
   <div class="ax"><span lang="en">Evaluation and gaming</span><span lang="ko">평가와 조작</span></div>
   <div class="q"><span lang="en">What happens when the evidence used to judge a model can be gamed?</span><span lang="ko">모델을 평가하는 근거가 조작될 수 있다면?</span></div>
-  <a class="node lead" href="#p-hindsight"><span class="role"><span lang="en">theory</span><span lang="ko">이론</span></span><b>Hindsight for Sale</b><span class="d"><span lang="en">Look-ahead leakage in vendor backtests: audits, trials and contracts</span><span lang="ko">벤더 백테스트의 미래정보 누수: 감사, 시험, 계약</span></span></a>
+  <a class="node lead" href="#p-hindsight"><span class="role"><span lang="en">theory</span><span lang="ko">이론</span></span><b>Hindsight for Sale</b><span class="d"><span lang="en">Look-ahead leakage in vendor backtests: when it helps the buyer, and when audits pay</span><span lang="ko">벤더 백테스트의 미래정보 누수: 언제 구매자에게 득이 되고, 감사는 언제 값어치가 있나</span></span></a>
   <div class="link" aria-hidden="true"></div>
   <div class="sup one">
   <a class="node " href="#p-distress"><span class="role"><span lang="en">evidence</span><span lang="ko">실증</span></span><b>Forecasting Distress</b><span class="d"><span lang="en">The calibration data: leakage in Korean early-warning models</span><span lang="ko">보정 자료: 한국 기업 부실 예측 모형의 누수</span></span></a>
@@ -222,8 +222,8 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
 <div>
   <div class="title">Hindsight for Sale: Look-Ahead Leakage and Acceptance Testing of Forecasting Vendors</div>
   <div class="meta"><span class="me">Jinhyung Bae</span> &#183; 2026 &#183; <span lang="en">Submitted</span><span lang="ko">투고</span></div>
-  <div class="note" lang="en">When a vendor&#8217;s backtest can see the future, leakage hurts the buyer exactly when it narrows the gap between good and bad vendors; a bound that holds in every equilibrium values point-in-time audits against live trials and deferred payment.</div>
-  <div class="note" lang="ko">벤더의 백테스트가 미래를 볼 수 있을 때, 누수는 좋은 벤더와 나쁜 벤더의 격차를 좁힐 때에만 구매자에게 해가 됨을 보임. 모든 균형에서 성립하는 상한으로 시점 재현 감사의 가치를 매기고 라이브 트라이얼·지급 유예와 비교.</div>
+  <div class="note" lang="en">A vendor can inflate its backtest with information unavailable at each forecast origin, but leakage is not always bad for the buyer: whether it helps turns on whether leaking saves the strong vendor effort and on how long the evaluation record is. For long records and exponential-family outcomes, a comparison of a Kullback&#8211;Leibler divergence with a Chernoff information decides it exactly; audits that deter leaking under any acceptance rule are a short-record tool and stop paying as records grow.</div>
+  <div class="note" lang="ko">벤더는 각 예측 시점에 없던 정보로 백테스트를 부풀릴 수 있지만, 누수가 구매자에게 늘 해로운 것은 아님을 보임. 득실은 누수가 강한 벤더의 노력을 덜어 주는지, 그리고 평가 기록이 얼마나 긴지에 달림. 기록이 길고 결과가 지수족 분포를 따르면 쿨백&#8211;라이블러 발산과 체르노프 정보의 비교로 정확히 갈림. 어떤 합격 규칙에서도 누수를 막는 감사는 짧은 기록용 도구이며, 기록이 길어지면 값어치가 사라짐.</div>
   <div class="tags"><a href="papers/Bae_Hindsight_for_Sale.pdf">PDF</a></div>
 </div>
 </div>
@@ -243,8 +243,8 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
 <div>
   <div class="title">Depth Before Escalation: Self-Reported Risk Indicators, Under-Reporting, and the Design of Risk-Based Monitoring</div>
   <div class="meta"><span class="me">Jinhyung Bae</span>, Dagyo Hur &#183; 2026 &#183; <span lang="en">Working paper</span><span lang="ko">작업 논문</span></div>
-  <div class="note" lang="en">When escalation in clinical-trial monitoring is triggered by indicators that sites report themselves, one signed design quantity decides whether stronger escalation induces effort or under-reporting; in the safe region it never raises harm. Verification depth and low-report flags both reach that region, but a flag computed from reported rates erodes the incentive for effort while depth does not; and a planner who ignores site responses picks designs with 22% more residual harm in a calibrated model.</div>
-  <div class="note" lang="ko">임상시험 모니터링에서 기관이 스스로 보고하는 지표로 에스컬레이션을 발동할 때, 부호를 가진 설계량 하나가 에스컬레이션 강화가 노력을 부를지 과소보고를 부를지를 결정함을 보임. 안전 영역에서는 에스컬레이션을 강화해도 해악이 늘지 않음. 검증 깊이와 저보고 플래그 모두 이 영역에 도달하게 하지만, 보고율로 계산한 플래그는 노력 유인을 깎고 깊이는 그렇지 않음. 또 보정 모형에서 기관의 반응을 무시한 설계자는 잔여 해악이 22% 큰 설계를 고름.</div>
+  <div class="note" lang="en">When escalation in clinical-trial monitoring is triggered by indicators that sites report themselves, one signed design quantity decides whether stronger escalation induces effort or under-reporting; in the safe region it never raises harm through site behavior. The two remedies are not interchangeable: a flag on reported rates lowers the effort incentive one for one while verification depth raises it, a contrast that survives peer-relative flags (under which the threshold alone no longer rules out under-reporting) and sites the flag sees unevenly. Against costless concealment, robust design deepens verification before escalating; in a calibrated model, a planner who ignores site responses leaves a median of 22% more harm.</div>
+  <div class="note" lang="ko">임상시험 모니터링에서 기관이 스스로 보고하는 지표로 에스컬레이션을 발동할 때, 부호를 가진 설계량 하나가 에스컬레이션 강화가 노력을 부를지 과소보고를 부를지를 결정함을 보임. 안전 영역에서는 에스컬레이션을 강화해도 기관 행동을 통해 해악이 늘지 않음. 두 처방은 서로 대체되지 않음: 보고율로 계산한 플래그는 노력 유인을 같은 만큼 깎고 검증 깊이는 오히려 키움. 이 대비는 동료 대비 플래그(설계량 조건만으로는 과소보고를 막지 못함)와 플래그가 기관마다 다르게 작동하는 경우에도 유지됨. 비용 없는 은폐에 대해서는 검증을 먼저 깊게 한 뒤 에스컬레이션하는 것이 강건한 설계이고, 보정 모형에서 기관 반응을 무시한 설계자는 잔여 해악이 중앙값 기준 22% 큼.</div>
 </div>
 </div>
 
