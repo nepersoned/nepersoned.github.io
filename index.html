@@ -152,7 +152,7 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
   <div class="sup one">
   <a class="node " href="#p-giveup"><span class="role"><span lang="en">evidence</span><span lang="ko">실증</span></span><b>Give Up to Get More</b><span class="d"><span lang="en">Language-model sampling: priors, not policies, set the gain</span><span lang="ko">언어 모델 샘플링: 이득을 정하는 건 정책이 아닌 사전 정보</span></span></a>
   </div>
-  <a class="node lead" href="#p-learning" style="margin-top:14px"><span class="role"><span lang="en">theory</span><span lang="ko">이론</span></span><b>Learning the Optimum</b><span class="d"><span lang="en">When the floor can be learned from the draws: exponent two</span><span lang="ko">시행만으로 바닥을 배울 수 있는 조건: 지수 2</span></span></a>
+  <a class="node lead" href="#p-learning" style="margin-top:14px"><span class="role"><span lang="en">theory</span><span lang="ko">이론</span></span><b>The Value of Floor Information</b><span class="d"><span lang="en">When the floor can be learned from the draws: exponent two</span><span lang="ko">시행만으로 바닥을 배울 수 있는 조건: 지수 2</span></span></a>
 </div>
 <div class="axis">
   <div class="ax"><span lang="en">Evaluation and gaming</span><span lang="ko">평가와 조작</span></div>
@@ -179,7 +179,7 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
 </svg>
 <div>
   <div class="title">Allocating Restarts Across Instances: The No-Information Ceiling and the Value of Knowing the Optimum</div>
-  <div class="meta"><span class="me">Jinhyung Bae</span> &#183; 2026 &#183; <span lang="en">Submitted</span><span lang="ko">투고</span></div>
+  <div class="meta"><span class="me">Jinhyung Bae</span> &#183; 2026 &#183; <span lang="en">Working paper</span><span lang="ko">작업 논문</span></div>
   <div class="note" lang="en">Without knowing each instance&#8217;s optimum, no restart policy, however adaptive, beats a static budget split with per-instance stopping by more than an exact ceiling; knowing the optimum is what moves past it. A guarded rule is never worse than equal allocation of half the budget, whatever the estimate, and replays of stored runs place most adaptive gains where the theory predicts.</div>
   <div class="note" lang="ko">여러 인스턴스에 재시작 예산을 나눌 때, 각 인스턴스의 최적값(바닥)을 모르면 어떤 적응형 정책도 인스턴스별 정지를 쓰는 정적 배분을 정확한 상한 이상으로 이기지 못함을 보임. 이 상한을 넘게 하는 것은 바닥 정보임. 가드 규칙은 추정이 어떻든 예산 절반의 균등 배분보다 나쁘지 않고, 저장된 실행 재현에서 적응형 이득은 대부분 이론이 예측한 곳에 나타남.</div>
   <div class="tags"><a href="https://arxiv.org/abs/2612.07517">arXiv:2612.07517</a></div>
@@ -187,7 +187,7 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
 </div>
 
 <div class="pub" id="p-learning">
-<svg class="thumb" viewBox="0 0 220 150" role="img" aria-label="Cost of learning the floor against the tail exponent: it vanishes from exponent two on" font-family="Times New Roman, Times, Noto Serif KR, serif">
+<svg class="thumb" viewBox="0 0 220 150" role="img" aria-label="Cost of not knowing the floor against the exponent at the floor: it vanishes from exponent two on" font-family="Times New Roman, Times, Noto Serif KR, serif">
 <line x1="24" y1="14" x2="24" y2="124" stroke="#8a93a6" stroke-width="1.2"/><line x1="24" y1="124" x2="210" y2="124" stroke="#8a93a6" stroke-width="1.2"/>
 <line x1="24" y1="104" x2="210" y2="104" stroke="#8a93a6" stroke-width="1" stroke-dasharray="3 3"/>
 <line x1="117" y1="14" x2="117" y2="124" stroke="#d64545" stroke-width="1.6" stroke-dasharray="5 3"/>
@@ -199,11 +199,11 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
 <text x="14" y="70" font-size="11" fill="#8a93a6" text-anchor="middle" transform="rotate(-90 14 70)">cost of learning &#8594;</text>
 </svg>
 <div>
-  <div class="title">Learning the Optimum from Restarts: The Hellinger Index and the Exponent-Two Threshold</div>
-  <div class="meta"><span class="me">Jinhyung Bae</span> &#183; 2026 &#183; <span lang="en">Submitted</span><span lang="ko">투고</span></div>
-  <div class="note" lang="en">Can a restart policy learn each instance&#8217;s optimum from its own draws? A Hellinger index sets a lower bound on the loss of every adaptive policy against knowing the optimum; for Weibull and Gamma shapes the optimum is learned if and only if the tail exponent at the floor is at least two, and below two the cost stays a constant factor above (at least 1.156 at exponent 1.5, certified in ball arithmetic).</div>
-  <div class="note" lang="ko">재시작 정책이 각 인스턴스의 최적값(바닥)을 자기 시행만으로 배울 수 있는지를 다룸. 헬링거 지수가 모든 적응형 정책의 손실(바닥을 아는 경우 대비)에 하한을 줌을 보임. Weibull·Gamma 형태에서는 바닥 근처 꼬리 지수가 2 이상일 때에만 바닥을 배울 수 있고, 2 미만이면 비용이 상수배 위에 머묾(지수 1.5에서 최소 1.156, 볼 연산으로 인증).</div>
-  <div class="tags"><a href="papers/Bae_Learning_the_Optimum.pdf">PDF</a></div>
+  <div class="title">The Value of Floor Information in Sequential Search: Hellinger Limits and Exact Constants</div>
+  <div class="meta"><span class="me">Jinhyung Bae</span> &#183; 2026 &#183; <span lang="en">Working paper</span><span lang="ko">작업 논문</span></div>
+  <div class="note" lang="en">When a budget of draws is shared across inputs, how much is it worth to know each input&#8217;s floor, the unknown lower end of its outcome law? The relative excess cost of every floor-free policy, however adaptive, is at least a constant times the squared floor shift that the draws cannot detect in Hellinger distance. For power exponent &#946; at the floor the loss is of order one below two, and above two it has exact order u<sup>&#8722;(1&#8722;2/&#946;)</sup>, attained by reusing every draw for estimation and search. Below two the cost ratio converges to the value of a Poisson stopping problem: exactly 2 at &#946; = 1, certified bounds elsewhere.</div>
+  <div class="note" lang="ko">여러 입력에 시행 예산을 나눌 때, 각 입력의 바닥(결과 분포의 모르는 왼쪽 끝점)을 아는 것의 값어치를 정량화함. 바닥을 모르는 모든 정책은 적응형이라도, 시행으로 헬링거 거리에서 구별할 수 없는 바닥 이동의 제곱에 비례하는 상대 초과비용을 피할 수 없음을 보임. 바닥 근처 지수 &#946;가 2 미만이면 손실이 상수 수준이고, 2 초과면 정확한 차수 u<sup>&#8722;(1&#8722;2/&#946;)</sup>이며 모든 시행을 추정과 탐색에 함께 쓰는 규칙이 이를 달성함. 2 미만에서 비용 비율은 포아송 극한 정지 문제의 값으로 수렴함: &#946; = 1에서 정확히 2, 그 밖에서는 인증된 구간.</div>
+  <div class="tags"><a href="papers/Bae_Value_of_Floor_Information.pdf">PDF</a></div>
 </div>
 </div>
 
@@ -221,7 +221,7 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
 </svg>
 <div>
   <div class="title">Hindsight for Sale: Look-Ahead Leakage and Acceptance Testing of Forecasting Vendors</div>
-  <div class="meta"><span class="me">Jinhyung Bae</span> &#183; 2026 &#183; <span lang="en">Submitted</span><span lang="ko">투고</span></div>
+  <div class="meta"><span class="me">Jinhyung Bae</span> &#183; 2026 &#183; <span lang="en">Working paper</span><span lang="ko">작업 논문</span></div>
   <div class="note" lang="en">A vendor can inflate its backtest with information unavailable at each forecast origin, but leakage is not always bad for the buyer: whether it helps turns on whether leaking saves the strong vendor effort and on how long the evaluation record is. For long records and exponential-family outcomes, a comparison of a Kullback&#8211;Leibler divergence with a Chernoff information decides it exactly; audits that deter leaking under any acceptance rule are a short-record tool and stop paying as records grow.</div>
   <div class="note" lang="ko">벤더는 각 예측 시점에 없던 정보로 백테스트를 부풀릴 수 있지만, 누수가 구매자에게 늘 해로운 것은 아님을 보임. 득실은 누수가 강한 벤더의 노력을 덜어 주는지, 그리고 평가 기록이 얼마나 긴지에 달림. 기록이 길고 결과가 지수족 분포를 따르면 쿨백&#8211;라이블러 발산과 체르노프 정보의 비교로 정확히 갈림. 어떤 합격 규칙에서도 누수를 막는 감사는 짧은 기록용 도구이며, 기록이 길어지면 값어치가 사라짐.</div>
   <div class="tags"><a href="papers/Bae_Hindsight_for_Sale.pdf">PDF</a></div>
