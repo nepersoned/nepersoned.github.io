@@ -110,9 +110,11 @@ html[lang="ko"] .hg .ax { letter-spacing: 0; }
 .hg .node .d { font-size: 13px; }
 .hg .link::before { top: 0; bottom: 4px; }
 .hg .link::after { top: auto; bottom: 0; border-bottom: 0; border-top: 6px solid var(--muted); }
+.hg .tier.t-bot .ax, .hg .tier.t-bot .q { margin-left: 14%; margin-right: 14%; }
 @media (max-width: 560px) {
   .hg .tier, .hg .tier.t-top, .hg .tier.t-bot { clip-path: none; padding: 14px; margin: 0; border-radius: 10px; }
   .hg .tier.t-top .row3 { margin: 0; }
+  .hg .tier.t-bot .ax, .hg .tier.t-bot .q { margin-left: 0; margin-right: 0; }
   .hg .row3 { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) { .map { grid-template-columns: 1fr; } }
