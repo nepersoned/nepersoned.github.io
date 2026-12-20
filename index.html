@@ -152,7 +152,7 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
   <div class="sup one">
   <a class="node " href="#p-giveup"><span class="role"><span lang="en">evidence</span><span lang="ko">실증</span></span><b>Give Up to Get More</b><span class="d"><span lang="en">Language-model sampling: priors, not policies, set the gain</span><span lang="ko">언어 모델 샘플링: 이득을 정하는 건 정책이 아닌 사전 정보</span></span></a>
   </div>
-  <a class="node lead" href="#p-learning" style="margin-top:14px"><span class="role"><span lang="en">theory</span><span lang="ko">이론</span></span><b>The Value of Floor Information</b><span class="d"><span lang="en">When the floor can be learned from the draws: exponent two</span><span lang="ko">시행만으로 바닥을 배울 수 있는 조건: 지수 2</span></span></a>
+  <a class="node lead" href="#p-learning" style="margin-top:14px"><span class="role"><span lang="en">theory</span><span lang="ko">이론</span></span><b>The Cost of an Unknown Floor</b><span class="d"><span lang="en">When the floor can be learned from the draws: exponent two</span><span lang="ko">시행만으로 바닥을 배울 수 있는 조건: 지수 2</span></span></a>
 </div>
 <div class="axis">
   <div class="ax"><span lang="en">Evaluation and gaming</span><span lang="ko">평가와 조작</span></div>
@@ -199,11 +199,11 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
 <text x="14" y="70" font-size="11" fill="#8a93a6" text-anchor="middle" transform="rotate(-90 14 70)">cost of learning &#8594;</text>
 </svg>
 <div>
-  <div class="title">The Value of Floor Information in Sequential Search: Hellinger Limits and Exact Constants</div>
+  <div class="title">The Cost of an Unknown Floor in Shared-Budget Sequential Search: A Poisson Limit Experiment and Hellinger Lower Bounds</div>
   <div class="meta"><span class="me">Jinhyung Bae</span> &#183; 2026 &#183; <span lang="en">Working paper</span><span lang="ko">작업 논문</span></div>
   <div class="note" lang="en">When a budget of draws is shared across inputs, how much is it worth to know each input&#8217;s floor, the unknown lower end of its outcome law? The relative excess cost of every floor-free policy, however adaptive, is at least a constant times the squared floor shift that the draws cannot detect in Hellinger distance. For power exponent &#946; at the floor the loss is of order one below two, and above two it has exact order u<sup>&#8722;(1&#8722;2/&#946;)</sup>, attained by reusing every draw for estimation and search. Below two the cost ratio converges to the value of a Poisson stopping problem: exactly 2 at &#946; = 1, certified bounds elsewhere.</div>
   <div class="note" lang="ko">여러 입력에 시행 예산을 나눌 때, 각 입력의 바닥(결과 분포의 모르는 왼쪽 끝점)을 아는 것의 값어치를 정량화함. 바닥을 모르는 모든 정책은 적응형이라도, 시행으로 헬링거 거리에서 구별할 수 없는 바닥 이동의 제곱에 비례하는 상대 초과비용을 피할 수 없음을 보임. 바닥 근처 지수 &#946;가 2 미만이면 손실이 상수 수준이고, 2 초과면 정확한 차수 u<sup>&#8722;(1&#8722;2/&#946;)</sup>이며 모든 시행을 추정과 탐색에 함께 쓰는 규칙이 이를 달성함. 2 미만에서 비용 비율은 포아송 극한 정지 문제의 값으로 수렴함: &#946; = 1에서 정확히 2, 그 밖에서는 인증된 구간.</div>
-  <div class="tags"><a href="papers/Bae_Value_of_Floor_Information.pdf">PDF</a></div>
+  <div class="tags"><a href="papers/Bae_Cost_of_Unknown_Floor.pdf">PDF</a></div>
 </div>
 </div>
 
@@ -252,6 +252,7 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
 <h2><span lang="en">Other papers</span><span lang="ko">기타 논문</span></h2>
 <ul class="plist">
 <li id="p-distress"><span class="t">Forecasting Distress with Statements That Did Not Yet Exist: Look-Ahead Leakage and Data Vintages in Early-Warning Models</span> <span class="meta">2026 &#183; <span lang="en">Submitted</span><span lang="ko">투고</span></span> <span class="tags"><a href="https://ssrn.com/abstract=7709638">SSRN:7709638</a><a href="https://github.com/nepersoned/lookahead-leakage-distress">Code &amp; results</a></span></li>
+<li id="p-hourglass"><span class="t">Who Trains When AI Writes the Code? Hourglass Workforces, Firm Size and the Market for Experienced Staff</span> <span class="meta">2026 &#183; <span lang="en">Working paper</span><span lang="ko">작업 논문</span></span> <span class="tags"><a href="papers/Bae_Who_Trains_When_AI_Writes_the_Code.pdf">PDF</a></span></li>
 <li id="p-giveup"><span class="t">Give Up to Get More: Priors, Not Policies, Govern Test-Time Compute Allocation</span> <span class="meta">2026 &#183; <span lang="en">Under review</span><span lang="ko">심사 중</span></span> <span class="tags"><a href="https://arxiv.org/abs/2611.06372">arXiv:2611.06372</a><a href="https://github.com/nepersoned/priors-not-policies">Code</a></span></li>
 </ul>
 
