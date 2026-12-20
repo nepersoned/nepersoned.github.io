@@ -93,6 +93,26 @@ html[lang="ko"] .axis .q { font-style: normal; }
 @keyframes flash { 0%, 35% { background: var(--tag); } 100% { background: transparent; } }
 html[lang="ko"] .node b { font-family: "Times New Roman", Times, serif; }
 html[lang="ko"] .axis .ax, html[lang="ko"] .node .role, html[lang="ko"] .rel .lab { letter-spacing: 0; }
+.hg-intro { font-size: 16px; color: var(--muted); margin: 0 0 14px; }
+.hg .tier { background: var(--card); padding: 16px 13% 18px; text-align: center; }
+.hg .tier.t-top { clip-path: polygon(0 0, 100% 0, 88% 100%, 12% 100%); padding: 16px 4% 22px; }
+.hg .tier.t-top .row3 { margin: 0 9%; }
+.hg .tier.neck { margin: 0 15%; padding: 14px 16px 16px; border-radius: 10px; border: 1px solid var(--accent); }
+.hg .tier.t-bot { clip-path: polygon(12% 0, 88% 0, 100% 100%, 0 100%); padding: 22px 4% 16px; }
+.hg .tier.t-bot .row1 { margin: 0 auto; max-width: 420px; }
+.hg .ax { font-size: 12.5px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+.hg .q { font-size: 15px; font-style: italic; margin: 2px 0 12px; line-height: 1.4; }
+html[lang="ko"] .hg .q { font-style: normal; }
+html[lang="ko"] .hg .ax { letter-spacing: 0; }
+.hg .row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: left; }
+.hg .row1 { text-align: left; }
+.hg .node b { font-size: 14.5px; }
+.hg .node .d { font-size: 13px; }
+@media (max-width: 560px) {
+  .hg .tier, .hg .tier.t-top, .hg .tier.t-bot { clip-path: none; padding: 14px; margin: 0; border-radius: 10px; }
+  .hg .tier.t-top .row3 { margin: 0; }
+  .hg .row3 { grid-template-columns: 1fr; }
+}
 @media (max-width: 560px) { .map { grid-template-columns: 1fr; } }
 html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !important; }
 @media (max-width: 560px) {
@@ -143,26 +163,34 @@ html[lang="en"] [lang="ko"], html[lang="ko"] [lang="en"] { display: none !import
 </div>
 
 <h2><span lang="en">Research map</span><span lang="ko">연구 지도</span></h2>
-<div class="map">
-<div class="axis">
-  <div class="ax"><span lang="en">Budget allocation</span><span lang="ko">예산 배분</span></div>
-  <div class="q"><span lang="en">How should a limited budget of attempts be spread across many problems?</span><span lang="ko">한정된 시도 예산을 여러 문제에 어떻게 나눌까?</span></div>
-  <a class="node lead" href="#p-restarts"><span class="role"><span lang="en">theory</span><span lang="ko">이론</span></span><b>Allocating Restarts</b><span class="d"><span lang="en">What knowing the optimum is worth: a ceiling for adaptive restart allocation</span><span lang="ko">최적값을 아는 것의 가치: 적응형 재시작 배분의 상한</span></span></a>
-  <div class="link" aria-hidden="true"></div>
-  <div class="sup one">
-  <a class="node " href="#p-giveup"><span class="role"><span lang="en">evidence</span><span lang="ko">실증</span></span><b>Give Up to Get More</b><span class="d"><span lang="en">Language-model sampling: priors, not policies, set the gain</span><span lang="ko">언어 모델 샘플링: 이득을 정하는 건 정책이 아닌 사전 정보</span></span></a>
+<p class="hg-intro"><span lang="en">Machines now make attempts cheaply; human judgment stays scarce. Looking back, my papers keep asking where that scarce judgment should go: at the level of single attempts, of checking, and of the people who do the judging.</span><span lang="ko">이제 시도는 기계가 싸게 만들고, 사람의 판단은 여전히 귀합니다. 돌아보면 제 논문들은 그 귀한 판단을 어디에 써야 하는지를 세 층에서 묻고 있습니다. 개별 시도, 검증, 그리고 판단하는 사람의 층입니다.</span></p>
+<div class="hg" role="group" aria-label="Research map shaped like an hourglass">
+<div class="tier t-top">
+  <div class="ax"><span lang="en">1 &#183; Attempts are cheap</span><span lang="ko">1 &#183; 시도는 싸다</span></div>
+  <div class="q"><span lang="en">How many tries should each problem get, and when is it time to stop?</span><span lang="ko">문제마다 몇 번 시도하고, 언제 멈춰야 할까?</span></div>
+  <div class="row3">
+  <a class="node " href="#p-restarts"><span class="role"><span lang="en">theory</span><span lang="ko">이론</span></span><b>Allocating Restarts</b><span class="d"><span lang="en">What knowing the optimum is worth</span><span lang="ko">최적값을 아는 것의 가치</span></span></a>
+  <a class="node " href="#p-learning"><span class="role"><span lang="en">theory</span><span lang="ko">이론</span></span><b>The Cost of an Unknown Floor</b><span class="d"><span lang="en">When the floor can be learned from the draws</span><span lang="ko">시행만으로 바닥을 배울 수 있는 조건</span></span></a>
+  <a class="node " href="#p-giveup"><span class="role"><span lang="en">evidence</span><span lang="ko">실증</span></span><b>Give Up to Get More</b><span class="d"><span lang="en">Language-model sampling: priors set the gain</span><span lang="ko">언어 모델 샘플링: 이득은 사전 정보가 정한다</span></span></a>
   </div>
-  <a class="node lead" href="#p-learning" style="margin-top:14px"><span class="role"><span lang="en">theory</span><span lang="ko">이론</span></span><b>The Cost of an Unknown Floor</b><span class="d"><span lang="en">When the floor can be learned from the draws: exponent two</span><span lang="ko">시행만으로 바닥을 배울 수 있는 조건: 지수 2</span></span></a>
 </div>
-<div class="axis">
-  <div class="ax"><span lang="en">Evaluation and gaming</span><span lang="ko">평가와 조작</span></div>
-  <div class="q"><span lang="en">What happens when the evidence used to judge a model can be gamed?</span><span lang="ko">모델을 평가하는 근거가 조작될 수 있다면?</span></div>
-  <a class="node lead" href="#p-hindsight"><span class="role"><span lang="en">theory</span><span lang="ko">이론</span></span><b>Hindsight for Sale</b><span class="d"><span lang="en">Look-ahead leakage in vendor backtests: when it helps the buyer, and when audits pay</span><span lang="ko">벤더 백테스트의 미래정보 누수: 언제 구매자에게 득이 되고, 감사는 언제 값어치가 있나</span></span></a>
-  <div class="link" aria-hidden="true"></div>
-  <div class="sup one">
-  <a class="node " href="#p-distress"><span class="role"><span lang="en">evidence</span><span lang="ko">실증</span></span><b>Forecasting Distress</b><span class="d"><span lang="en">The calibration data: leakage in Korean early-warning models</span><span lang="ko">보정 자료: 한국 기업 부실 예측 모형의 누수</span></span></a>
+<div class="link" aria-hidden="true"></div>
+<div class="tier neck">
+  <div class="ax"><span lang="en">2 &#183; Judgment is the bottleneck</span><span lang="ko">2 &#183; 판단이 병목이다</span></div>
+  <div class="q"><span lang="en">Where should scarce checking go, especially when the evidence can be gamed?</span><span lang="ko">귀한 검증을 어디에 써야 할까? 근거가 조작될 수 있다면 더욱.</span></div>
+  <div class="row3">
+  <a class="node " href="#p-rbm"><span class="role"><span lang="en">theory</span><span lang="ko">이론</span></span><b>Depth Before Escalation</b><span class="d"><span lang="en">Clinical-trial monitoring under self-reporting</span><span lang="ko">자가보고 아래의 임상시험 모니터링</span></span></a>
+  <a class="node " href="#p-hindsight"><span class="role"><span lang="en">theory</span><span lang="ko">이론</span></span><b>Hindsight for Sale</b><span class="d"><span lang="en">Leakage in vendor backtests; when audits pay</span><span lang="ko">벤더 백테스트 누수와 감사의 값어치</span></span></a>
+  <a class="node " href="#p-distress"><span class="role"><span lang="en">evidence</span><span lang="ko">실증</span></span><b>Forecasting Distress</b><span class="d"><span lang="en">Leakage in Korean early-warning models</span><span lang="ko">한국 부실 예측 모형의 누수</span></span></a>
   </div>
-  <a class="node lead" href="#p-rbm" style="margin-top:14px"><span class="role"><span lang="en">theory</span><span lang="ko">이론</span></span><b>Depth Before Escalation</b><span class="d"><span lang="en">Clinical-trial monitoring: when self-reported indicators invite under-reporting</span><span lang="ko">임상시험 모니터링: 자가보고 지표가 과소보고를 부를 때</span></span></a>
+</div>
+<div class="link" aria-hidden="true"></div>
+<div class="tier t-bot">
+  <div class="ax"><span lang="en">3 &#183; Who supplies the judgment</span><span lang="ko">3 &#183; 판단은 누가 공급하나</span></div>
+  <div class="q"><span lang="en">Once AI writes the code, which firms still train the people who judge?</span><span lang="ko">AI가 코드를 쓰면, 판단할 사람은 어느 회사가 길러낼까?</span></div>
+  <div class="row1">
+  <a class="node " href="#p-hourglass"><span class="role"><span lang="en">working paper</span><span lang="ko">작업 논문</span></span><b>Who Trains When AI Writes the Code?</b><span class="d"><span lang="en">Hourglass workforces, firm size and the market for experienced staff</span><span lang="ko">모래시계형 인력 구조, 기업 규모, 경력직 시장</span></span></a>
+  </div>
 </div>
 </div>
 
